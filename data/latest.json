@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-01T08:05:02.557422Z",
+  "updated": "2026-12-02T06:17:12.795838Z",
   "feeds": [
     {
+      "source": "detik.com",
+      "title": "RI Swasembada Pangan, Prabowo: Dunia Kaget Kita Tak Impor Beras Lagi"
+    },
+    {
       "source": "antaranews.com",
-      "title": "Polda Jatim tetapkan empat tersangka baru penganiayaan siswi"
+      "title": "Prabowo targetkan RI berhenti impor BBM dalam 3--4 tahun ke depan"
     },
     {
       "source": "tempo.co",
@@ -11,19 +15,19 @@
     },
     {
       "source": "republika.co.id",
-      "title": "Ketum Muhammadiyah Kutuk dan Dorong Pelaku Perundungan Siswi di Malang Dihukum Agar Ada Efek Jera"
+      "title": "Dikabarkan Mundur dari PSI, Ahmad Ali Tampak Duduk Bersama dengan Jokowi dan Kaesang"
     },
     {
       "source": "viva.co",
-      "title": "Deretan Game Baru Xbox Desember 2026, Ada Rayman Legends Retold hingga Hollow Knight: Silksong"
+      "title": "Reuni Akbar 212 di Monas, Polisi Siapkan 7 Kantong Parkir untuk 1.450 Bus hingga 1.150 Mobil"
     },
     {
       "source": "jpnn.com",
-      "title": "PT BNP Paribas Asset Management dan Bank BCA Luncurkan BNP Paribas PUSAKA"
+      "title": "Buron Berhari-hari, 4 Pelaku Pengeroyokan Remaja Cicendo Ditangkap"
     },
     {
       "source": "times.co.id",
-      "title": "Bangun Branding Gemilang Rosella, IIK Bhakti Wiyata Dampingi UMKM lewat Program Aksara"
+      "title": "Austria Desak Uni Eropa Bertindak atas Kekerasan Pemukim Israel di Tepi Barat"
     },
     {
       "source": "BBC Indonesia",
@@ -31,7 +35,7 @@
     },
     {
       "source": "antaranews Jogja",
-      "title": "PLN dan PUPESDM DIY perkuat kemitraan pengembangan SPKLU"
+      "title": "KPK panggil Dirut PT Wikatama Indah Sigaret Indonesia sebagai saksi"
     }
   ]
 }
