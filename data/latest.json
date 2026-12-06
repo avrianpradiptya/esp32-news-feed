@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-05T21:01:56.232456Z",
+  "updated": "2026-12-06T02:51:57.066955Z",
   "feeds": [
     {
+      "source": "detik.com",
+      "title": "Skandal Eks Sopir-Aspri Wabup Garut Kepergok Ngamar Kini Diproses Polisi"
+    },
+    {
       "source": "antaranews.com",
-      "title": "Gol tunggal Kaio Nunes bawa Java United bungkam PSIM 1-0"
+      "title": "Gunung Dukono erupsi Minggu pagi, lontarkan abu setinggi 800 meter"
     },
     {
       "source": "tempo.co",
@@ -11,19 +15,19 @@
     },
     {
       "source": "republika.co.id",
-      "title": "Bos Judi Ini Berani Gugat Kebijakan Pajak Zohran Mamdani"
+      "title": "Kemendes dan ICMI Sepakati Kerja Sama Pembangunan Desa dan Daerah Tertinggal"
     },
     {
       "source": "viva.co",
-      "title": "Tata Janeeta Ngamuk Anaknya Jadi Korban Bullying: Jangan Pernah Merasa Punya Kuasa!"
+      "title": "Menlu Oman dan Iran Jajaki Langkah Redakan Ketegangan Kawasan"
     },
     {
       "source": "jpnn.com",
-      "title": "Polisi, TNI, dan BNN Gerebek Kampung Narkoba Tarakan, Ini Hasilnya"
+      "title": "Cuaca Surabaya 6 Desember 2026, Pagi dan Malam Berpotensi Gerimis"
     },
     {
       "source": "times.co.id",
-      "title": "Art Panji 2026 Buka Ruang Seniman Lintas Daerah, Dwi Cahyono Bidik Malang Jadi Barometer Seni Rupa"
+      "title": "Bangunan Pasar Singosari Ambruk, Empat Korban Tertimpa Reruntuhan"
     },
     {
       "source": "BBC Indonesia",
@@ -31,7 +35,7 @@
     },
     {
       "source": "antaranews Jogja",
-      "title": "Bawaslu: Politik uang dan politik identitas jadi tantangan pemilu"
+      "title": "Pertamina Patra Niaga: Kilang Balikpapan berjalan normal"
     }
   ]
 }
