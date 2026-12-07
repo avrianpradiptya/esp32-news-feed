@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-07T01:36:14.272048Z",
+  "updated": "2026-12-07T10:43:03.905396Z",
   "feeds": [
     {
+      "source": "detik.com",
+      "title": "11 Rumah Rusak Akibat Hujan dan Angin Kencang di Serang"
+    },
+    {
       "source": "antaranews.com",
-      "title": "Pakistan gagalkan penyanderaan massal di proyek tambang Reko Diq"
+      "title": "Kemenkes: di RI belum ditemukan varian PJ.2.1 COVID-19"
     },
     {
       "source": "tempo.co",
@@ -11,19 +15,19 @@
     },
     {
       "source": "republika.co.id",
-      "title": "Papua Mau ke Mana?"
+      "title": "Delapan Tersangka Penyebar Hoaks Akibatkan Kerusuhan Papua Ditetapkan, Dua Buron"
     },
     {
       "source": "viva.co",
-      "title": "Sarwendah Sekakmat Ruben Onsu Soal Cicilan Rumah: Kami Sangat Diuntungkan"
+      "title": "Wuling Cloud EV Pecah Ban di Tol, Fitur Keselamatan Jadi Sorotan"
     },
     {
       "source": "jpnn.com",
-      "title": "Tavares Dipecat, Persebaya Tunjuk Uston Nawawi Jadi Karteker"
+      "title": "Jadwal Pekan ke-13 Super League: Persija Main di Tuah Pahoe"
     },
     {
       "source": "times.co.id",
-      "title": "Era Pakde Tetap Hits, Dewa 19 Tutup Sempurna Konser di Stadion Gajayana"
+      "title": "Antisipasi Kepadatan Nataru, Operasional Truk Besar di Penyebrangan Ketapang-Gilimanuk Dibatasi Mulai 18 Desember 2026"
     },
     {
       "source": "BBC Indonesia",
@@ -31,7 +35,7 @@
     },
     {
       "source": "antaranews Jogja",
-      "title": "Mayoritas wilayah Indonesia berpotensi hujan ringan"
+      "title": "Siapkan generasi berkualitas sejak masa prakonsepsi"
     }
   ]
 }
