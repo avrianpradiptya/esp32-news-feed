@@ -1,29 +1,33 @@
 {
-  "updated": "2026-12-09T22:55:31.147973Z",
+  "updated": "2026-12-10T10:57:14.472020Z",
   "feeds": [
     {
+      "source": "detik.com",
+      "title": "BEM SI Demo di Patung Kuda, Lalin Jalan Medan Merdeka Selatan Dialihkan"
+    },
+    {
       "source": "antaranews.com",
-      "title": "Gubernur Papua minta pemerintah pusat bantu pemulihan pascakerusuhan"
+      "title": "Malaysia pertanyakan perluasan fasilitas militer Filipina di Balabac"
     },
     {
       "source": "tempo.co",
-      "title": "Pelindo One Customer 2026, Perkuat Kemitraan Bisnis dan Integrasi Layanan Kepelabuhanan"
+      "title": "Bupati Sukabumi Hadiri Rapat Paripurna DPRD, Bahas Hasil Reses dan Perubahan Propemperda 2026"
     },
     {
       "source": "republika.co.id",
-      "title": "Mbappe Gemilang, Real Madrid Taklukkan Arsenal 4-2 di Liga Champions"
+      "title": "Wakil Rektor III UMJ Jadi Ketua Bidang Gizi dan Penanggulangan Stunting PP IAKMI 2026–2030"
     },
     {
       "source": "viva.co",
-      "title": "Masih Ingat Tommy Kurniawan? Dulu Aktor Sinetron, Kini Resmi Lulus S2"
+      "title": "Jangan Tunggu Sakit! Ini Alasan Penting Cek Kesehatan Sebelum Bepergian, Terutama Naik Pesawat"
     },
     {
       "source": "jpnn.com",
-      "title": "Rencana Mobil Listrik Nasional Dapat Catatan Kritis dari Lembaga Riset Ekonomi"
+      "title": "Noverizky Ajak Alumni Unpar Jabodetabek Perkuat Kebersamaan Lewat Kongres IKA"
     },
     {
       "source": "times.co.id",
-      "title": "6 Warga Kota Probolinggo Korban Kerusuhan Wamena Pulang, 21 Masih Bertahan"
+      "title": "Potensi Kemacetan di Pelabuhan Ketapang Banyuwangi Jadi Perhatian Kapolda Jatim"
     },
     {
       "source": "BBC Indonesia",
@@ -31,7 +35,7 @@
     },
     {
       "source": "antaranews Jogja",
-      "title": "ANTARA Jogja Berbagi di Panti Asuhan Mukti Insani"
+      "title": "Menteri PPN: Hilirisasi komoditas perkebunan menuju Indonesia Emas"
     }
   ]
 }
