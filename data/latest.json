@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-15T05:52:20.688516Z",
+  "updated": "2026-12-16T01:44:14.789042Z",
   "feeds": [
     {
+      "source": "detik.com",
+      "title": "⁠Fakta Terkini Ratusan WNA Tersangka Judol Hayam Wuruk Segera Diadili"
+    },
+    {
       "source": "antaranews.com",
-      "title": "Wapres Amran sebut jalan tembus Papua disiapkan Rp1,9 triliun"
+      "title": "ASDP perkuat kesiapan angkutan Nataru di 18 lintasan pantauan nasional"
     },
     {
       "source": "tempo.co",
@@ -11,19 +15,19 @@
     },
     {
       "source": "republika.co.id",
-      "title": "Mitchell Baker Pamit dari Georgetown Soccer, Dua Setengah Tahun Penuh Prestasi"
+      "title": "Bruno Fernandes Disebut Beban yang Tak Pantas di Manchester United"
     },
     {
       "source": "viva.co",
-      "title": "Perkuat Bisnis Inti, PTPP Raih Kontrak Baru Jaringan Gas Bumi untuk Rumah Tangga Senilai Rp4,19 Triliun"
+      "title": "MA Tolak Kasasi UGM soal Keterbukaan Informasi Ijazah Jokowi"
     },
     {
       "source": "jpnn.com",
-      "title": "Lewat Wisata Edukasi, PIK2 Kenalkan Urgensi Air Bersih kepada Pelajar"
+      "title": "Prof. Jimly Usul Wapres Tak Dipilih di Pemilu, Tetapi oleh MPR"
     },
     {
       "source": "times.co.id",
-      "title": "13 Orang Tewas dalam Penembakan Massal di Kolombia"
+      "title": "Singgung Intervensi Politik, KH Choirul Anam Mundur dari Pencalonan Ketua FKUB Cianjur 2026–2031"
     },
     {
       "source": "BBC Indonesia",
@@ -31,7 +35,7 @@
     },
     {
       "source": "antaranews Jogja",
-      "title": "Amran yakin banyak putra-putri terbaik layak jadi Mentan"
+      "title": "Piala Raja: Villarreal tersingkir, Sevilla menang adu penalti"
     }
   ]
 }
