@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-18T00:00:54.693305Z",
+  "updated": "2026-12-18T04:26:54.683346Z",
   "feeds": [
     {
+      "source": "detik.com",
+      "title": "Amran Pimpin Rapat Pagi Lagi, Bahas Jangka Panjang Pembangunan Papua"
+    },
+    {
       "source": "antaranews.com",
-      "title": "Dewa United kembali ke puncak klasemen seusai bekuk Isenmulang FC 2-1"
+      "title": "Rupiah menguat didorong optimisme terhadap saham terkait AI"
     },
     {
       "source": "tempo.co",
@@ -11,19 +15,19 @@
     },
     {
       "source": "republika.co.id",
-      "title": "Denzel Dumfries Catat Sejarah, Real Madrid Maju ke 16 Besar Copa del Rey"
+      "title": "Mahfud MD: Pemilihan Wapres Amran Sah Secara Konstitusi, tak Bisa Dibatalkan"
     },
     {
       "source": "viva.co",
-      "title": "17,53 Juta Orang Diprediksi Masuk Jawa Barat Selama Libur Nataru"
+      "title": "Bos JDT Tunku Ismail Sebut Persib Raksasa Sepak Bola Indonesia usai Ditahan Imbang, Doakan Sukses di ACL 2"
     },
     {
       "source": "jpnn.com",
-      "title": "Persita vs Persebaya: Uston Nawawi Punya Tantangan untuk Bajul Ijo"
+      "title": "Harga Emas di Pegadaian Hari Ini 18 Desember, Antam Rp2,511 Juta Per Gram"
     },
     {
       "source": "times.co.id",
-      "title": "Jatim Dorong Kepemimpinan Perempuan Masuk dalam Kebijakan Penanggulangan Bencana"
+      "title": "Angkat Isu AI dalam Pendidikan, Akademisi UNISMA Tampil di ICON-ELT 2026"
     },
     {
       "source": "BBC Indonesia",
@@ -31,7 +35,7 @@
     },
     {
       "source": "antaranews Jogja",
-      "title": "KPK kembali tahan Harno Trimadi sebagai tersangka kasus perkeretaapian"
+      "title": "Whoosh hadirkan tempat sampah berbasis AI yang bisa ditukar rupiah"
     }
   ]
 }
