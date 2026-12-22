@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-22T12:19:26.884896Z",
+  "updated": "2026-12-22T19:45:00.327285Z",
   "feeds": [
+    {
+      "source": "detik.com",
+      "title": "Libur Nataru, Menhut Perketat Pengawasan di 57 TN dan 145 TWA"
+    },
     {
       "source": "antaranews.com",
       "title": "Satgas PKH serahkan uang Rp23,97 triliun hasil penertiban ke negara"
@@ -11,19 +15,19 @@
     },
     {
       "source": "republika.co.id",
-      "title": "Danantara Siapkan AJSI, Portofolio Tiga UUS Rampung Maret 2027"
+      "title": "Wali Kota Semarang Optimistis Libur Nataru 2027 Dongkrak Ekonomi dan PAD Daerah"
     },
     {
       "source": "viva.co",
-      "title": "Polisi Sebut Ijonk Kembali Pakai Narkoba Usai Bebas dari Penjara pada Januari 2026"
+      "title": "Kembali Bersama Insanul Fahmi, Wardatina Mawa: Hal yang Aku Perjuangkan Setelah Divorce"
     },
     {
       "source": "jpnn.com",
-      "title": "Ini Komitmen Gubernur Jateng Soal 14 Aksi Pencegahan Korupsi"
+      "title": "IKA UNJ Gelar Rawamangun Fest 2026, Dimeriahkan Java Jive Hingga Bernadya"
     },
     {
       "source": "times.co.id",
-      "title": "Operasi Lilin Semeru 2026, Banyuwangi Kerahkan Ratusan Personel Jaga 216 Objek hingga Antisipasi Macet"
+      "title": "Bank Jatim Dukung Program Gentengisasi Pemerintah"
     },
     {
       "source": "BBC Indonesia",
@@ -31,7 +35,7 @@
     },
     {
       "source": "antaranews Jogja",
-      "title": "Nataru, PLN siagakan lebih dari 69 ribu personel dan 5.550 SPKLU"
+      "title": "Hari Ibu, PDIP Kota Yogyakarta perkuat peran perempuan cegah stunting"
     }
   ]
 }
