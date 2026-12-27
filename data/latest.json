@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-27T09:39:16.365611Z",
+  "updated": "2026-12-27T16:44:10.790632Z",
   "feeds": [
     {
+      "source": "detik.com",
+      "title": "Hendak ke Kebun, Lansia di Pandeglang Hilang di Gunung Pulosari"
+    },
+    {
       "source": "antaranews.com",
-      "title": "Polda Metro bongkar modus penipuan tiket BTS lewat tautan Google Form"
+      "title": "IRGC: Dua kapal tanker minyak tabrak ranjau di Selat Hormuz"
     },
     {
       "source": "tempo.co",
@@ -11,19 +15,19 @@
     },
     {
       "source": "republika.co.id",
-      "title": "Delapan Kru Kapal Tenggelam di Perairan Kangean Dievakuasi ke Surabaya"
+      "title": "Legislator Apresiasi Pengungkapan Jaringan Narkoba di Air Itam"
     },
     {
       "source": "viva.co",
-      "title": "Rekor Sementara Arus Balik Natal, Penumpang Kereta ke Jakarta Tembus 48 Ribu"
+      "title": "172 Ribu Kendaraan Masuk Jakarta H+1 Natal, Arus dari Trans Jawa dan Bandung Mendominasi"
     },
     {
       "source": "jpnn.com",
-      "title": "Urai Kepadatan Arus Balik Natal, Polres Malang Menyiapkan Sejumlah Jalur Alternatif"
+      "title": "Komdigi Perkuat 70 Frekuensi Radio Konser BTS di GBK"
     },
     {
       "source": "times.co.id",
-      "title": "Cinta Quran Foundation Syiarkan Islam Melalui Masjid di 3 Benua dan Entaskan Buta Aksara Al-Quran"
+      "title": "Banyuwangi Gelar Kejurkab BMX, Ajang Penjaringan Bibit Putra Daerah dan Pembinaan Balap Liar"
     },
     {
       "source": "BBC Indonesia",
@@ -31,7 +35,7 @@
     },
     {
       "source": "antaranews Jogja",
-      "title": "Bank Jateng Jepara salurkan bantuan PPKK RTLH senilai Rp280 juta"
+      "title": "Wapres tunjuk eks Mendes Eko Putro Sandjojo sebagai Plt. Setwapres"
     }
   ]
 }
