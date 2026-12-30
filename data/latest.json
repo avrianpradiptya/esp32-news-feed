@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-29T18:26:04.153069Z",
+  "updated": "2026-12-30T00:00:08.067502Z",
   "feeds": [
     {
+      "source": "detik.com",
+      "title": "5 Fakta Puluhan Karyawan Pabrik di Bekasi Keracunan Gas Amonia"
+    },
+    {
       "source": "antaranews.com",
-      "title": "Di Istana Merdeka, Prabowo kumpulkan pimpinan TNI dan Polri"
+      "title": "Manchester City bermain imbang tanpa gol kontra Everton"
     },
     {
       "source": "tempo.co",
@@ -11,15 +15,15 @@
     },
     {
       "source": "republika.co.id",
-      "title": "MA Catat Penurunan Sanksi Hakim dan Aparatur pada 2026, Kepatuhan LHKPN Capai 100 Persen"
+      "title": "Lagi, BGN Kembalikan Rp3,11 Triliun Sisa Belanja MBG ke Kas Negara"
     },
     {
       "source": "viva.co",
-      "title": "Komitmen Investasi Rp11.600 Triliun, Syahganda Dorong Inovasi Keuangan Digital"
+      "title": "Paul Pogba Sentil 'Mulut Pedas' Legenda Manchester United: Berhenti Menjatuhkan Mental Pemain"
     },
     {
       "source": "jpnn.com",
-      "title": "Fabio Calonego Akhirnya Buka Suara soal Masa Depannya di Persija"
+      "title": "Ada Baiknya Pengguna Xpeng X9 di Indonesia Lakukan Pengecekan Berkala"
     },
     {
       "source": "times.co.id",
@@ -31,7 +35,7 @@
     },
     {
       "source": "antaranews Jogja",
-      "title": "Haedar ingatkan perkembangan teknologi AI perlu disikapi secara bijak"
+      "title": "Wamenekraf apresiasi replika ARMY BOMB raksasa pecahkan rekor MURI"
     }
   ]
 }
