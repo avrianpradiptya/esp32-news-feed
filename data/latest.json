@@ -1,9 +1,13 @@
 {
-  "updated": "2027-01-01T19:26:31.950665Z",
+  "updated": "2027-01-02T00:58:54.114611Z",
   "feeds": [
     {
+      "source": "detik.com",
+      "title": "Riwayat Sakit Thareq Habibie Sebelum Wafat"
+    },
+    {
       "source": "antaranews.com",
-      "title": "Kemenpar sambut wisman di bandara pada awal tahun 2027"
+      "title": "Cuaca Jakarta diprediksi hujan mulai siang hingga malam"
     },
     {
       "source": "tempo.co",
@@ -11,19 +15,19 @@
     },
     {
       "source": "republika.co.id",
-      "title": "CEO Bayern Muenchen Tegaskan Ambisi Tetap di Level Elit Eropa"
+      "title": "Serangan AS-Israel ke Iran Tewaskan Balita Dua Tahun"
     },
     {
       "source": "viva.co",
-      "title": "Dikira Jalani Hukuman dengan Baik, Napi Ini Ternyata Kabur Lewat Gorong-gorong dan Buron Selama 3 Bulan"
+      "title": "Subhan Palal Patahkan Omongan Jokowi soal Gugatan Hak Pensiun Gibran Disebut Operasi Politik"
     },
     {
       "source": "jpnn.com",
-      "title": "Polres Batola Dapat Tangkapan Besar Narkoba Awal Tahun Baru"
+      "title": "Cek Jadwal dan Harga Tiket Bus AKAP dari Bali ke Pulau Jawa Sabtu (2/1)"
     },
     {
       "source": "times.co.id",
-      "title": "Saat Sirene Banjir Berbunyi, Siapkah Kota Melindungi Warga dan Layanan Dasar?"
+      "title": "Anggaran Antibanjir dan Ujian Kota: Apa yang Berubah bagi Warga setelah Proyek Selesai?"
     },
     {
       "source": "BBC Indonesia",
@@ -31,7 +35,7 @@
     },
     {
       "source": "antaranews Jogja",
-      "title": "IDM menyambut lima wisatawan pertama pertunjukan Legenda Roro Jonggrang"
+      "title": "Hurzeler nilai posisi klasemen tak cerminkan kualitas asli MU"
     }
   ]
 }
